@@ -60,7 +60,7 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.25,
+          "min_clearance": 0.0,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 2,
@@ -212,6 +212,7 @@
       "track_widths": [
         0.0,
         0.2,
+        0.25,
         0.5,
         1.0,
         2.0
@@ -537,7 +538,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.37,
+        "track_width": 0.2,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3
@@ -758,7 +759,7 @@
         "uuid": "2a9b1972-c170-4d1c-9074-7162a9bc6dbe"
       }
     ],
-    "used_designators": "#PWR282,#PWR310,D17-18,U26-27",
+    "used_designators": "Q8,U29",
     "variants": []
   },
   "sheets": [
